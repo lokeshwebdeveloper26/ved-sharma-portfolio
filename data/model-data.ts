@@ -64,11 +64,11 @@ export const modelData: ModelData = {
   instagram: "vedd_in_frame",
 
   ecommerce: [
-  /**{
+  {
     name: "Flipkart",
-    url: "https://www.flipkart.com/",
-    description: "Shop featured products and collections.",
-  },*/
+    url: "https://www.flipkart.com/cubby-boys-graphic-print-cotton-blend-oversized-t-shirt/p/itm072ba6542ff9a?pid=KTBHQGDXSZJ9GAYH",
+    description: "Shop featured products and collections,  Boys Graphic Print Cotton Blend Oversized T Shirt ",
+  },
 ],
 
   /**
@@ -323,6 +323,20 @@ export const modelData: ModelData = {
     category: "Fashion",
     thumbnail: "/portfolio/profile.JPG",
     src: "/portfolio/videos/Ved-compressed.mp4",
+    type: "mp4",
+  },
+  {
+    title: "Ved Model Shoot",
+    category: "RAW Video FOOTAGE",
+    thumbnail: "/portfolio/profile.JPG",
+    src: "/portfolio/videos/ved Sharma.mp4",
+    type: "mp4",
+  },
+  {
+    title: "Ved Model Shoot",
+    category: "LIVE ADVERTISEMENT RECORDING FOOTAGE",
+    thumbnail: "/portfolio/profile.JPG",
+    src: "/portfolio/videos/ved Sharma (1).MP4",
     type: "mp4",
   },
 ],
